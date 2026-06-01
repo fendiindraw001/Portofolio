@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fendi Indra Wardana - Portfolio</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #34495e;
+            --accent-color: #3498db;
+            --text-color: #333;
+            --bg-color: #f4f7f6;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: var(--white);
+            text-align: center;
+            padding: 4rem 2rem;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #ecf0f1;
+            margin-bottom: 1rem;
+        }
+
+        .contact-info a {
+            color: var(--accent-color);
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+
+        .section {
+            background: var(--white);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .section h2 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+            text-transform: uppercase;
+            font-size: 1.5rem;
+        }
+
+        .item {
+            margin-bottom: 1.5rem;
+        }
+
+        .item:last-child {
+            margin-bottom: 0;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 0.5rem;
+        }
+
+        .item-header h3 {
+            color: var(--secondary-color);
+            font-size: 1.2rem;
+        }
+
+        .item-header .date {
+            font-size: 0.9rem;
+            color: #7f8c8d;
+            font-weight: bold;
+        }
+
+        .item-subtitle {
+            font-style: italic;
+            color: #7f8c8d;
+            margin-bottom: 0.5rem;
+        }
+
+        ul {
+            list-style-position: inside;
+            padding-left: 1rem;
+        }
+
+        li {
+            margin-bottom: 0.3rem;
+            color: #555;
+        }
+
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .skill-tag {
+            background-color: var(--accent-color);
+            color: var(--white);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .item-header {
+                flex-direction: column;
+            }
+            .item-header .date {
+                margin-top: 0.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>FENDI INDRA WARDANA</h1>
+        <p>Marketing Management Student</p>
+        <div class="contact-info">
+            <p>Samarinda, Kalimantan Timur | 0857-8792-1018</p>
+            <a href="mailto:fendiindrawardana1609@gmail.com">fendiindrawardana1609@gmail.com</a> | 
+            <a href="https://www.linkedin.com/in/fendiindraw" target="_blank">LinkedIn Profile</a>
+        </div>
+    </header>
+
+    <div class="container">
+        
+        <div class="section">
+            <h2>Self Description</h2>
+            <p>I am a Marketing Management student at the Samarinda State Polytechnic who has an interest in marketing, administration, and finance. Skilled in using applications such as Microsoft Office and Google Docs. Have good communication skills, are confident in public speaking, and are enthusiastic about meeting new people. I love building relationships and being able to convey ideas persuasively. Motivated to continue to grow in the world of marketing and contribute to providing positive results for the company.</p>
+        </div>
+
+        <div class="section">
+            <h2>Education</h2>
+            <div class="item">
+                <div class="item-header">
+                    <h3>Bachelor in Management Marketing</h3>
+                    <span class="date">Apr 2023 - Present</span>
+                </div>
+                <div class="item-subtitle">Samarinda State Polytechnic</div>
+                <ul>
+                    <li><strong>GPA:</strong> 3.66/4.00</li>
+                    <li><strong>Relevant Courses:</strong> Consumer Behavior, Retail Marketing, Marketing Information Systems, Public Relations, Customer Service.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Work Experience</h2>
+            
+            <div class="item">
+                <div class="item-header">
+                    <h3>Team Member Store</h3>
+                    <span class="date">Dec 2024 - Mar 2026</span>
+                </div>
+                <div class="item-subtitle">PT Eka Boga Inti</div>
+                <ul>
+                    <li>Serving the needs of food preferences to customers.</li>
+                    <li>Prepare various supporting facilities and infrastructure to support the smooth operation of the restaurant.</li>
+                    <li>Provide friendly and responsive service to customers.</li>
+                    <li>Apply up selling and cross selling techniques to encourage increased sales.</li>
+                    <li>Prepare, process, and serve dishes according to service standards.</li>
+                    <li>Cleaning tableware and maintaining the richness of the restaurant area so that it remains hygienic and comfortable for customers.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <h3>Barista & Cashier Selalu Teh</h3>
+                    <span class="date">Aug 2023 - Dec 2023</span>
+                </div>
+                <div class="item-subtitle">PT Foodholic Group</div>
+                <ul>
+                    <li>Providing services to customers while recommending products that suit consumer preferences.</li>
+                    <li>Implement an up-selling and cross-selling strategy to increase sales value.</li>
+                    <li>Design and create attractive promotions for social media, especially Instagram.</li>
+                    <li>Manage and record outlet financial transactions accurately and regularly.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <h3>Crew Store</h3>
+                    <span class="date">Dec 2022 - May 2023</span>
+                </div>
+                <div class="item-subtitle">Cv Kebab Kota Raja</div>
+                <ul>
+                    <li>Provide direct service to customers to ensure customer satisfaction.</li>
+                    <li>Preparing and processing kebab products according to quality standards.</li>
+                    <li>Record and recap all outlet's daily financial transactions regularly.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <h3>Operation Support Intern</h3>
+                    <span class="date">Apr 2022 - Jun 2022</span>
+                </div>
+                <div class="item-subtitle">PT BANK RAKYAT INDONESIA</div>
+                <ul>
+                    <li>Assisting creditors in the process of preparing administrative documents for the purpose of applying for credit.</li>
+                    <li>Updating and rearranging all archival documents to keep them neat and organized.</li>
+                    <li>Serves as a customer service assistant in supporting customer service.</li>
+                    <li>Contribute to improving the company's achievements, especially audit assessments.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Project Experience</h2>
+            
+            <div class="item">
+                <div class="item-header">
+                    <h3>Scientific Paper "Digital Feasibility of Yaka Photo & Studio"</h3>
+                    <span class="date">Mar 2025</span>
+                </div>
+                <ul>
+                    <li>Carry out technical analysis of research design and methodology.</li>
+                    <li>Conducting direct observations in the field related to the research object.</li>
+                    <li>Processing and compiling the results of observations into the form of a structured report.</li>
+                    <li>Compile, calculate, and evaluate all aspects of the company's finances.</li>
+                    <li>Publish research results in Enrichment: Journal of Management.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <h3>Analysis of PT PELNI's Marketing Information System (Member)</h3>
+                    <span class="date">Aug 2025</span>
+                </div>
+                <ul>
+                    <li>Collect all sources of information and manage them into a Database system.</li>
+                    <li>Analyze the problems faced by the company through the database.</li>
+                    <li>Provide suggestions or input to address problems faced by the company in the marketing department.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <h3>Service Quality Analysis of GAP Mie Gacoan Samarinda (Member)</h3>
+                    <span class="date">Mar 2025</span>
+                </div>
+                <ul>
+                    <li>Conduct observations to identify the types of calculations that are relevant in the data analysis.</li>
+                    <li>Processing and analyzing quantitative data using SPSS software.</li>
+                    <li>Provide suggestions and solutions based on the results of analysis of the problems faced.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Organizational & Volunteer Experience</h2>
+            
+            <div class="item">
+                <div class="item-header">
+                    <h3>Head of Human Capital Division</h3>
+                    <span class="date">Jun 2024 - Present</span>
+                </div>
+                <div class="item-subtitle">Ragam Cakap</div>
+                <ul>
+                    <li>Designing and compiling work programs during the organization's management period.</li>
+                    <li>Fully responsible for the implementation and supervision of all work programs that are being carried out.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <h3>Health Coordinator & PDD Div Member</h3>
+                    <span class="date">Aug 2024</span>
+                </div>
+                <div class="item-subtitle">Inaugural Lecture of Business Adm & Omaru 2024</div>
+                <ul>
+                    <li>Develop workflows and supervise the health condition of new students during the activity.</li>
+                    <li>Carry out documentation of activities regularly every day, both photos and videos.</li>
+                    <li>Design and craft creative content to upload to the organization's Instagram account.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <h3>Member of the Social Sciences Div</h3>
+                    <span class="date">Jan 2024 - Jan 2025</span>
+                </div>
+                <div class="item-subtitle">Business Adm Student Association</div>
+                <ul>
+                    <li>Responsible for the planning and implementation of the Goes To School work program.</li>
+                    <li>Serving as Master of Ceremony (MC) in lecturer sharing activities.</li>
+                </ul>
+            </div>
+            
+            <div class="item">
+                <div class="item-header">
+                    <h3>Volunteer</h3>
+                    <span class="date">Aug 2023</span>
+                </div>
+                <div class="item-subtitle">Polnes Teaching</div>
+                <ul>
+                    <li>Accompanying elementary school students in the learning process to improve their understanding of the material.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Skills</h2>
+            <div class="skills-container">
+                <span class="skill-tag">Indonesian (Native)</span>
+                <span class="skill-tag">English (Intermediate)</span>
+                <span class="skill-tag">MS Office</span>
+                <span class="skill-tag">Google Docs</span>
+                <span class="skill-tag">Canva</span>
+                <span class="skill-tag">CapCut</span>
+                <span class="skill-tag">Time Management</span>
+                <span class="skill-tag">Teamwork</span>
+                <span class="skill-tag">Fast Learner</span>
+                <span class="skill-tag">Adaptability</span>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
